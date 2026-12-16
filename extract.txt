@@ -1,0 +1,4 @@
+Automated extraction agent instructions:
+1. Open chart URL.
+2. Parse SVG / DOM elements to extract date codes and corresponding revenue values.
+3. Output JSON format as specified.
